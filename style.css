@@ -1,0 +1,218 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins, sans-serif;
+}
+
+/* GLOBAL BODY */
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#020617,#020617,#0f172a,#020617);
+    color:white;
+}
+
+/* HOME PAGE CENTER ONLY */
+body.home{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* INNER PAGES NORMAL FLOW */
+body.inner{
+    display:block;
+}
+
+/* HERO CENTER CARD */
+.hero{
+    text-align:center;
+    padding:60px 80px;
+    background:rgba(15,23,42,0.7);
+    backdrop-filter:blur(18px);
+    border-radius:25px;
+    box-shadow:0 20px 60px rgba(0,0,0,0.6);
+    animation:fadeIn 0.8s ease;
+}
+
+/* TITLE */
+.hero h1{
+    font-size:44px;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+/* SUBTITLE */
+.subtitle{
+    color:#94a3b8;
+    margin-bottom:40px;
+    font-size:18px;
+}
+
+/* BUTTON */
+.enter-btn{
+    display:inline-block;
+    padding:16px 38px;
+    border-radius:14px;
+    background:linear-gradient(135deg,#6366f1,#22c55e);
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+    letter-spacing:0.5px;
+    transition:0.3s;
+}
+
+.enter-btn:hover{
+    transform:translateY(-3px) scale(1.05);
+    box-shadow:0 15px 35px rgba(0,0,0,0.5);
+}
+
+/* animation */
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* ===== PAGE TITLE ===== */
+.page-title{
+    text-align:center;
+    margin-top:60px;
+    margin-bottom:40px;
+}
+
+.page-title h1{
+    font-size:42px;
+    font-weight:700;
+}
+
+/* ===== YEARS GRID ===== */
+.year-container{
+    width:90%;
+    max-width:1200px;
+    margin:0 auto 80px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:28px;
+}
+
+/* YEAR CARD */
+.year-card{
+    height:120px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:20px;
+    text-decoration:none;
+    font-size:28px;
+    font-weight:600;
+    color:white;
+    background:rgba(255,255,255,0.04);
+    backdrop-filter:blur(10px);
+    border:1px solid rgba(255,255,255,0.08);
+    transition:0.35s;
+}
+
+/* hover glow */
+.year-card:hover{
+    transform:translateY(-6px) scale(1.05);
+    background:linear-gradient(135deg,#6366f1,#22c55e);
+    box-shadow:0 20px 40px rgba(0,0,0,0.5);
+}
+
+/* HEADER */
+.top-header{
+    background:white;
+    color:black;
+    padding:14px 40px;
+}
+
+.logo-area{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+.logo{
+    height:48px;
+}
+
+.inst-name h2{
+    font-size:18px;
+    font-weight:700;
+}
+
+.inst-name p{
+    font-size:13px;
+    color:#555;
+}
+
+/* NAVBAR */
+.navbar{
+    background:#0f2a38;
+    padding:12px 40px;
+}
+
+.navbar a{
+    color:white;
+    margin-right:25px;
+    text-decoration:none;
+    font-weight:500;
+}
+
+.navbar a:hover{
+    color:#22c55e;
+}
+
+/* ===== EVENT GRID ===== */
+.event-container{
+    width:90%;
+    max-width:1200px;
+    margin:0 auto 80px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:40px;
+}
+
+/* EVENT CARD */
+.event-card{
+    position:relative;
+    height:220px;
+    border-radius:18px;
+    overflow:hidden;
+    text-decoration:none;
+    background:#0f172a;
+    box-shadow:0 15px 35px rgba(0,0,0,0.6);
+    transition:0.35s;
+}
+
+.event-card img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    opacity:0.75;
+    transition:0.35s;
+}
+
+.event-card:hover img{
+    transform:scale(1.08);
+    opacity:0.9;
+}
+
+.event-name{
+    position:absolute;
+    bottom:0;
+    left:0;
+    width:100%;
+    padding:18px;
+    background:linear-gradient(transparent,rgba(0,0,0,0.85));
+    font-size:22px;
+    font-weight:600;
+    color:white;
+}

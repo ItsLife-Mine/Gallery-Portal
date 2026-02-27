@@ -1,0 +1,150 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins, sans-serif;
+}
+
+/* Transparent because inside dashboard iframe */
+body{
+    background:transparent;
+    color:white;
+}
+
+/* FORM CARD */
+.form-box{
+    background:linear-gradient(145deg,#0f172a,#020617);
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.6);
+    width:450px;
+    margin:50px auto;
+}
+
+/* Heading */
+.form-box h2{
+    margin-bottom:25px;
+    font-weight:600;
+}
+
+/* INPUT GROUP */
+.input-group-modern{
+    display:flex;
+    align-items:center;
+    background:#020617;
+    border-radius:12px;
+    overflow:hidden;
+    border:1px solid rgba(255,255,255,0.15);
+}
+
+/* INPUT */
+.input-group-modern input{
+    flex:1;
+    padding:14px 16px;
+    border:none;
+    outline:none;
+    background:transparent;
+    color:white;
+    font-size:15px;
+}
+
+.input-group-modern input::placeholder{
+    color:#94a3b8;
+}
+
+/* BUTTON */
+.input-group-modern button{
+    padding:14px 22px;
+    border:none;
+    background:#6366f1;
+    color:white;
+    font-weight:600;
+    font-size:14px;
+    cursor:pointer;
+    transition:0.25s;
+}
+
+/* Hover */
+.input-group-modern button:hover{
+    background:#4f46e5;
+}
+
+/* Success msg */
+.success{
+    margin-top:15px;
+    color:#22c55e;
+    font-weight:500;
+}
+select{
+    flex:1;
+    padding:14px 16px;
+    border:none;
+    outline:none;
+    background:transparent;
+    color:white;
+}
+
+input[type="file"]{
+    flex:1;
+    color:#94a3b8;
+}
+/* =========================
+   Fix dropdown dark mode
+========================= */
+
+.custom-select{
+    background:#020617 !important;
+    color:white !important;
+    border:1px solid rgba(255,255,255,0.2) !important;
+}
+
+.custom-select:focus{
+    box-shadow:0 0 0 0.2rem rgba(99,102,241,0.35) !important;
+    border-color:#6366f1 !important;
+}
+
+/* dropdown options visible */
+.custom-select option{
+    background:#ffffff;
+    color:#000000;
+}
+/* Fix long dropdown white panel height */
+select.form-select{
+    background-color:#020617 !important;
+    color:white !important;
+}
+
+/* Windows dropdown hover */
+select.form-select option:hover{
+    background:#6366f1;
+    color:white;
+}
+.admin-table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    color:black;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.admin-table th{
+    background:#0f172a;
+    color:white;
+    padding:12px;
+}
+
+.admin-table td{
+    padding:10px;
+    border-bottom:1px solid #ddd;
+}
+
+.admin-table input{
+    padding:6px;
+}
+
+.admin-table a{
+    color:red;
+    font-weight:600;
+}
